@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111110">
+  <meta name="description" content="Create something unforgettable with poya.kaalam. Premium reels, cinematic edits and creative visual storytelling.">
+  <meta property="og:title" content="poya.kaalam — Make Every Moment a Story">
+  <meta property="og:description" content="Premium reels and creative storytelling. Let's create something unforgettable.">
+  <meta property="og:image" content="https://yourdomain.com/og-image.jpg">
+  <meta property="og:type" content="website">
+  <title>poya.kaalam — Creative Reels & Visual Stories</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="logo" href="#" aria-label="poya.kaalam home">poya<span>.</span>kaalam</a>
+      <div class="nav-right">
+        <a class="nav-link" href="#reels" data-en="Our work" data-ml="ഞങ്ങളുടെ സൃഷ്ടികൾ">Our work</a>
+        <a class="nav-link" href="#booking" data-en="Book a reel" data-ml="റീൽ ബുക്ക് ചെയ്യൂ">Book a reel</a>
+        <button class="lang-btn" id="langBtn" type="button" aria-label="Switch language">മലയാളം</button>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="eyebrow" data-en="CREATIVE VISUAL STUDIO" data-ml="ക്രിയേറ്റീവ് വിഷ്വൽ സ്റ്റുഡിയോ">CREATIVE VISUAL STUDIO</div>
+      <h1 data-en-html="Every moment deserves a <em>story.</em>" data-ml-html="ഓരോ നിമിഷത്തിനും ഒരു <em>കഥ.</em>">Every moment deserves a <em>story.</em></h1>
+      <p data-en="We turn your ideas into scroll-stopping reels. Let's create something worth remembering." data-ml="നിങ്ങളുടെ ആശയങ്ങളെ മനോഹരമായ റീലുകളാക്കി മാറ്റാം. ഓർമ്മയിൽ നിൽക്കുന്ന ഒന്നൊരുക്കാം.">We turn your ideas into scroll-stopping reels. Let's create something worth remembering.</p>
+      <a href="#booking" class="primary-btn" data-en="LET'S CREATE →" data-ml="തുടങ്ങാം →">LET'S CREATE →</a>
+      <div class="hero-index" aria-hidden="true">IDEAS INTO IMPACT&nbsp; / &nbsp;01</div>
+    </header>
+
+    <main>
+      <section class="section" id="reels">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">SELECTED WORK</div>
+            <h2 data-en="Our creations." data-ml="ഞങ്ങളുടെ സൃഷ്ടികൾ.">Our creations.</h2>
+          </div>
+          <p>01 — 02</p>
+        </div>
+
+        <div class="reel-grid">
+          <article class="reel-card">
+            <div class="reel-preview">
+              <video src="reels/reel1.mp4" poster="reels/reel1.jpg" controls playsinline preload="none" aria-label="First creative reel"></video>
+            </div>
+            <div class="reel-info">
+              <h3>Visual Story 01</h3>
+              <p>Creative storytelling</p>
+            </div>
+          </article>
+          <article class="reel-card">
+            <div class="reel-preview">
+              <video src="reels/reel2.mp4" poster="reels/reel2.jpg" controls playsinline preload="none" aria-label="Second creative reel"></video>
+            </div>
+            <div class="reel-info">
+              <h3>Visual Story 02</h3>
+              <p>Made to stand out</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="booking" id="booking">
+        <div class="booking-intro">
+          <div class="eyebrow">LET'S WORK TOGETHER</div>
+          <h2 data-en="Tell us your idea." data-ml="നിങ്ങളുടെ ആശയം പറയൂ.">Tell us your idea.</h2>
+          <p data-en="Fill in the details and let's make something amazing." data-ml="വിവരങ്ങൾ നൽകൂ, നമുക്കൊരുമിച്ച് മനോഹരമായൊരു റീൽ ഒരുക്കാം.">Fill in the details and let's make something amazing.</p>
+        </div>
+
+        <div class="form-box">
+          <form id="bookingForm" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="name">Your name <span class="required">*</span></label>
+                <input id="name" name="name" autocomplete="name" placeholder="Enter your name" required>
+                <p class="error" id="nameError" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="brand">Brand / Business <span class="required">*</span></label>
+                <input id="brand" name="brand" placeholder="Your brand name" required>
+                <p class="error" id="brandError" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="phone">WhatsApp number <span class="required">*</span></label>
+                <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+91 XXXXX XXXXX" required>
+                <p class="error" id="phoneError" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="instagram">Instagram username / link</label>
+                <input id="instagram" name="instagram" placeholder="@yourusername">
+              </div>
+
+              <fieldset class="field full fieldset">
+                <legend class="field-label">Style or mood <span class="required">*</span></legend>
+                <div class="choice-group" id="moods">
+                  <label class="choice"><input type="checkbox" name="mood" value="Funny"><span>😂 Funny</span></label>
+                  <label class="choice"><input type="checkbox" name="mood" value="Emotional"><span>❤️ Emotional</span></label>
+                  <label class="choice"><input type="checkbox" name="mood" value="Nostalgic"><span>✨ Nostalgic</span></label>
+                  <label class="choice"><input type="checkbox" name="mood" value="Premium"><span>💎 Premium</span></label>
+                  <label class="choice"><input type="checkbox" name="mood" value="Fast and trendy"><span>🔥 Fast &amp; trendy</span></label>
+                </div>
+                <p class="error" id="moodError" aria-live="polite"></p>
+              </fieldset>
+
+              <fieldset class="field full fieldset">
+                <legend class="field-label">Do you have a logo, photos or videos to share? <span class="required">*</span></legend>
+                <div class="choice-group">
+                  <label class="choice"><input type="radio" name="assets" value="Yes"><span>Yes</span></label>
+                  <label class="choice"><input type="radio" name="assets" value="No"><span>No</span></label>
+                </div>
+                <p class="error" id="assetsError" aria-live="polite"></p>
+              </fieldset>
+
+              <div class="field full">
+                <label for="reference">Reference reel link (optional)</label>
+                <input id="reference" name="reference" type="url" inputmode="url" placeholder="https://instagram.com/reel/...">
+                <p class="error" id="referenceError" aria-live="polite"></p>
+              </div>
+
+              <div class="field full">
+                <label for="date">Delivery date needed <span class="required">*</span></label>
+                <input id="date" name="date" type="date" required>
+                <p class="error" id="dateError" aria-live="polite"></p>
+              </div>
+
+              <div class="field full">
+                <label for="notes">Anything else we should know?</label>
+                <textarea id="notes" name="notes" rows="4" placeholder="Tell us about your idea, concept or special requirements..."></textarea>
+              </div>
+
+              <div class="field full">
+                <label class="consent" for="consent">
+                  <input type="checkbox" id="consent" name="consent">
+                  <span>I agree to be contacted on WhatsApp. <span class="required">*</span></span>
+                </label>
+                <p class="error" id="consentError" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <button type="submit" class="submit-btn">SEND MY REQUEST ON WHATSAPP ↗</button>
+            <p class="privacy">🔒 Your details are sent only to poya.kaalam on WhatsApp.</p>
+          </form>
+
+          <div class="success" id="success" role="status" aria-live="polite" hidden>
+            <div class="success-icon" aria-hidden="true">✓</div>
+            <h2>Thank you!</h2>
+            <p>Your request is ready. Just press Send in WhatsApp.</p>
+            <a class="fallback-btn" id="fallback" href="#" target="_blank" rel="noopener noreferrer">Open WhatsApp again ↗</a>
+            <p class="privacy">Your details are sent only to poya.kaalam on WhatsApp.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a class="logo" href="#">poya<span>.</span>kaalam</a>
+      <p>© <span id="year"></span> poya.kaalam. All rights reserved.</p>
+      <a href="https://www.instagram.com/poya.kaalam/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+    </footer>
+  </div>
+</body>
+</html>
