@@ -1,0 +1,4 @@
+# Plain static site (HTML, CSS and JS) with no build step and no dependencies.
+# The site lives in a nested folder, so publish that folder as-is.
+[build]
+  publish = "poya-kaalam-v2 (1)/poya-kaalam"
